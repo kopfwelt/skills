@@ -1,7 +1,7 @@
 ---
 name: issue
-summary: Turns a finding into a GitHub issue — verified, categorized,
-  prioritized, cross-referenced, and checked against the existing ones first.
+summary: Claude-Skill, der aus Befunden GitHub-Issues macht. Er prüft den
+  Code, vergibt Labels und Priorität und sucht vorher nach Duplikaten.
 description: Files findings, bug reports, audit results and review notes as
   GitHub issues — with the repository's own label taxonomy, one severity, code
   references that were actually read, and a duplicate check against the open
