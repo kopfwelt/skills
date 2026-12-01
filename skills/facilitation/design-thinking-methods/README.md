@@ -84,4 +84,4 @@ Upload in claude.ai under Settings → Capabilities → Skills.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/kopfwelt/skills/blob/main/LICENSE).
