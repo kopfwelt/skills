@@ -1,8 +1,8 @@
 ---
 name: ship
-summary: Takes work from the working tree to a reviewed pull request —
-  branch, commits, push, PR, merge-conflict resolution and a code review with the
-  fixes applied.
+summary: Claude-Skill, der eure Änderungen bis zum geprüften Pull Request
+  bringt, mit Commits, gelösten Merge-Konflikten und eingearbeitetem
+  Code-Review.
 description: Takes work that exists only in the working tree all the way to a
   reviewed pull request — branch, commits, push, PR, merge-conflict
   resolution, code review with inline comments and applied fixes, and

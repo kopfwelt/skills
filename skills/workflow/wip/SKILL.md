@@ -1,5 +1,7 @@
 ---
 name: wip
+summary: Claude-Skill, der aus Git und GitHub ein Board eurer offenen Arbeit
+  baut, mit Pull Requests, Branches, Worktrees und Änderungen ohne Commit.
 description: Builds one board of everything you have in flight — open PRs,
   branches without a PR, stray worktrees, uncommitted work, review
   requests, parked handoffs — by deriving it from git and GitHub instead
